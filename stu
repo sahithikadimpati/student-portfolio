@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Sahithi | Developer Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+    background: #0b1220;
+    color: #e2e8f0;
+    overflow-x: hidden;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    position: sticky;
+    top: 0;
+    background: rgba(11, 18, 32, 0.85);
+    backdrop-filter: blur(10px);
+}
+
+nav h2 {
+    color: #38bdf8;
+}
+
+nav a {
+    color: #e2e8f0;
+    margin-left: 18px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: radial-gradient(circle at top, #1e293b, #0b1220);
+}
+
+.hero h1 {
+    font-size: 54px;
+    color: #38bdf8;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-top: 10px;
+    color: #94a3b8;
+}
+
+.cursor {
+    display: inline-block;
+    width: 10px;
+    background: #38bdf8;
+    margin-left: 5px;
+    animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0; }
+}
+
+section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 70px 20px;
+}
+
+h2 {
+    color: #38bdf8;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: #111827;
+    padding: 20px;
+    border-radius: 14px;
+    margin-bottom: 15px;
+    transition: 0.3s;
+    border: 1px solid #1f2937;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill {
+    background: #1f2937;
+    padding: 8px 14px;
+    border-radius: 20px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 14px;
+    background: #38bdf8;
+    color: #0b1220;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0ea5e9;
+}
+
+.contact {
+    text-align: center;
+    color: #94a3b8;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+    border-top: 1px solid #1f2937;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Sahithi</h2>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <h1>Hi, I'm Sahithi 👩‍💻</h1>
+    <p id="typing"></p>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        Computer Science Engineering student passionate about building clean, scalable, and modern web applications.
+        Focused on improving problem-solving skills and becoming industry-ready.
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <span class="skill">Python</span>
+        <span class="skill">Java</span>
+        <span class="skill">C++</span>
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">GitHub</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+        <h3>CodSoft Internship Tasks</h3>
+        <p>Completed structured web development tasks using HTML & CSS.</p>
+        <a class="btn" href="https://github.com/sahithikadimpati/codsoft-internship-tasks" target="_blank">
+            View Project
+        </a>
+    </div>
+
+    <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>Responsive personal portfolio built with modern UI design principles.</p>
+        <a class="btn" href="#">Live Demo</a>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Email: 25cs098@rmkec.ac.in</p>
+    <p>GitHub: github.com/sahithikadimpati</p>
+</section>
+
+<footer>
+    Built with consistency 🚀 | Sahithi
+</footer>
+
+<script>
+const text = "Aspiring Web Developer | CSE Student | Future Software Engineer";
+let i = 0;
+
+function typing() {
+    if (i < text.length) {
+        document.getElementById("typing").innerHTML =
+            text.substring(0, i + 1) + '<span class="cursor"></span>';
+        i++;
+        setTimeout(typing, 60);
+    }
+}
+typing();
+</script>
+
+</body>
+</html>
